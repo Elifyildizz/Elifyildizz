@@ -10,4 +10,3 @@
 - 🎓 MSc Student @ **Sakarya University – Software Engineering**
 - 🎓 BSc Graduate @ **Üsküdar University – Software Engineering**
 - 🔍 Interests: **Digital Forensics**, **Reinforcement Learning**, **Traffic Simulation (SUMO)**
-- 🌍 Based in **İstanbul, Türkiye 🇹🇷**
