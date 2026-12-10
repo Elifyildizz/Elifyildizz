@@ -1,15 +1,16 @@
 <h1 align="center">Hi there 👋 I'm Elif Yıldız</h1>
 <p align="center">
-  🧠 Software Engineering MSc | 🔬 Research Assistant at UTAA | 💼 <a href="https://www.linkedin.com/in/elif-yildizz/">LinkedIn – Elif Yıldız</a>
+  🧠 Software Engineer | 🔬 Research Assistant at İstanbul University-Cerrahpaşa | 💼 <a href="https://www.linkedin.com/in/elif-yildizz/">LinkedIn – Elif Yıldız</a>
 </p>
 
 ## 🚀 About Me
 
-- 👩‍💻 I’m **@Elifyildizz**
+- 👩‍💻 I'm **@Elifyildizz**
+- 🧪 Working as a **Research Assistant** @ **İstanbul University-Cerrahpaşa – Institute of Forensic Medicine and Forensic Sciences** (Digital Forensics Lab)
 - 🎓 MSc Student @ **Sakarya University – Software Engineering**
 - 🎓 BSc Graduate @ **Üsküdar University – Software Engineering**
-- 🧪 Working as a **Research Assistant** @ **University of Turkish Aeronautical Association**
-- 🌍 Based in **Türkiye 🇹🇷**
+- 🔍 Interests: **Digital Forensics**, **Reinforcement Learning**, **Traffic Simulation (SUMO)**
+- 🌍 Based in **İstanbul, Türkiye 🇹🇷**
 
 ## 📊 GitHub Stats
 
